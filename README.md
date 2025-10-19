@@ -4,9 +4,9 @@ Um aplicativo de Pomodoro desenvolvido com React Native e Expo para ajudar na ge
 
 ## Funcionalidades
 
-- **Timer Pomodoro**: Sessões de foco de 25 minutos
-- **Pausas Curtas**: Intervalos de 5 minutos
-- **Pausas Longas**: Intervalos de 15 minutos
+- **Timer Pomodoro**: Sessões de foco de 25 segundos
+- **Pausas Curtas**: Intervalos de 5 segundos
+- **Pausas Longas**: Intervalos de 15 segundos
 - **Notificações**: Alertas ao final do timer (web) ou notificações nativas (mobile)
 - **Feedback Háptico**: Vibração ao final do timer
 - **Interface Intuitiva**: Design limpo e fácil de usar
